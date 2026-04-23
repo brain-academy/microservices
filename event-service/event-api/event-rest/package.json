@@ -12,7 +12,7 @@
         "event-domain": "0.0.1",
         "event-discord-client": "0.0.1",
         "express": "~4.16.1",
-        "uuid": "8.3.2"
+        "uuid": "14.0.0"
     },
     "devDependencies": {
         "@babel/core": "^7.12.3",
