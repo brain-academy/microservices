@@ -10,7 +10,7 @@
     },
     "dependencies": {
         "uuidv4": "6.2.6",
-        "uuid": "8.3.2"
+        "uuid": "14.0.0"
     },
     "devDependencies": {
         "@types/uuid": "3.4.3"
